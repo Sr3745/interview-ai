@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mock Interview</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1 style="color: #a855f7; text-shadow: 0 0 15px rgba(168,85,247,0.8);">Mock Interview</h1>
+            <p>Enter Company & Role to start the session.</p>
+        </header>
+        <div class="interface-box glow-purple" style="flex-direction: column; justify-content: flex-start; overflow-y: auto;">
+            <div id="chat-log" style="width: 100%; text-align: left; padding: 10px;"></div>
+            <div style="display: flex; gap: 10px; width: 100%; padding: 10px; margin-top: auto;">
+                <input type="text" id="user-input" placeholder="Google, Frontend Dev..." style="flex: 1; padding: 10px; border-radius: 5px; background: #111; border: 1px solid #333; color: white;">
+                <button id="send-btn" class="login-button">Send</button>
+            </div>
+        </div>
+        <a href="index.html" class="back-button">← Back to Dashboard</a>
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

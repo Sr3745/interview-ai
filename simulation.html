@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real World Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1 style="color: #3b82f6; text-shadow: 0 0 15px rgba(59,130,246,0.8);">Simulation</h1>
+            <p>Solve high-pressure workplace scenarios.</p>
+        </header>
+        <div class="interface-box glow-blue" style="flex-direction: column; padding: 20px;">
+            <button id="gen-scenario-btn" class="login-button">Generate New Scenario</button>
+            <div id="scenario-log" style="width: 100%; text-align: left; margin-top: 20px;"></div>
+            <input type="text" id="scenario-input" placeholder="Your solution..." style="width: 100%; padding: 10px; margin-top: 15px; background: #111; border: 1px solid #333; color: white; display: none;">
+        </div>
+        <a href="index.html" class="back-button">← Back to Dashboard</a>
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

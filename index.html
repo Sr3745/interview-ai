@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Interview AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>Welcome, <span id="user-info" class="glow-text"></span></h1>
+            <p>Select a module to begin your training.</p>
+            <button id="logout-btn" class="login-button" style="border-color: #ef4444; color: #ef4444; margin-top: 1rem;">Log Out</button>
+        </header>
+        <div class="card-grid">
+            <a href="mock-interview.html" class="card glow-purple">
+                <h2>Mock Interview</h2>
+                <p>Simulate a real interview based on your target company.</p>
+            </a>
+            <a href="rejected.html" class="card glow-red">
+                <h2>Rejected?</h2>
+                <p>Analyze your rejection feedback and fix your weak spots.</p>
+            </a>
+            <a href="simulation.html" class="card glow-blue">
+                <h2>Real World</h2>
+                <p>Survive high-stress, on-the-job problem-solving prompts.</p>
+            </a>
+        </div>
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
