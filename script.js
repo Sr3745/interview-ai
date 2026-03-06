@@ -58,16 +58,12 @@ onAuthStateChanged(auth, (user) => {
 
 // --- GEMINI AI LOGIC ---
 async function askGemini(prompt) {
-    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${GEMINI_API_KEY}`;
-    const res = await fetch(url, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
-    });
-    const data = await res.json();
-    return data.candidates[0].content.parts[0].text;
+    // Vercel will look for this variable in the environment
+    const apiKey = window.process?.env?.NEXT_PUBLIC_GEMINI_API_KEY || "YOUR_KEY_FOR_LOCAL_TESTING";
+    
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${apiKey}`;
+    // ... rest of your fetch code ...
 }
-
 // 1. Mock Interview Mode
 const sendBtn = document.getElementById('send-btn');
 const chatLog = document.getElementById('chat-log');
