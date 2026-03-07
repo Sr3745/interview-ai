@@ -8,16 +8,28 @@
 </head>
 <body>
     <main class="container">
-        <header class="header">
-            <h1 style="color: #a855f7; text-shadow: 0 0 15px rgba(168,85,247,0.8);">Mock Interview</h1>
-            <p>Enter Company & Role to start the session.</p>
+        <header class="header" style="margin-bottom: 1.5rem;">
+            <h1 style="color: #a855f7; text-shadow: 0 0 15px rgba(168,85,247,0.6);">Mock Interview</h1>
+            <p>Configure your target company and role to begin.</p>
         </header>
-        <div class="interface-box glow-purple" style="flex-direction: column; justify-content: flex-start; overflow-y: auto;">
-            <div id="chat-log" style="width: 100%; text-align: left; padding: 10px;"></div>
-            <div style="display: flex; gap: 10px; width: 100%; padding: 10px; margin-top: auto;">
-                <input type="text" id="user-input" placeholder="Google, Frontend Dev..." style="flex: 1; padding: 10px; border-radius: 5px; background: #111; border: 1px solid #333; color: white;">
-                <button id="send-btn" class="login-button">Send</button>
+        
+        <div class="interface-box glow-purple" style="flex-direction: column; overflow: hidden;">
+            
+            <div id="setup-section" style="padding: 30px; display: flex; flex-direction: column; gap: 15px; height: 100%; justify-content: center; align-items: center; background: #050505;">
+                <h2 style="color: white; margin-bottom: 10px; font-size: 1.5rem;">Interview Configuration</h2>
+                <input type="text" id="company-input" placeholder="Target Company (e.g. Google, Amazon)" style="width: 100%; max-width: 400px; padding: 12px; border-radius: 6px; background: #111; border: 1px solid #333; color: white;">
+                <input type="text" id="role-input" placeholder="Target Role (e.g. Frontend Dev)" style="width: 100%; max-width: 400px; padding: 12px; border-radius: 6px; background: #111; border: 1px solid #333; color: white;">
+                <button id="start-interview-btn" class="login-button" style="width: 100%; max-width: 400px; background: #a855f7; color: white; border: none; font-weight: bold; margin-top: 10px;">Start Session</button>
             </div>
+
+            <div id="chat-section" style="display: none; flex-direction: column; height: 100%;">
+                <div id="chat-log" style="width: 100%; text-align: left; padding: 20px; flex-grow: 1; overflow-y: auto;"></div>
+                <div style="display: flex; gap: 10px; width: 100%; padding: 20px; border-top: 1px solid #222; background: #050505;">
+                    <input type="text" id="user-input" placeholder="Type your answer..." style="flex: 1; padding: 10px; border-radius: 5px; background: #111; border: 1px solid #333; color: white;">
+                    <button id="send-btn" class="login-button" style="border-color: #a855f7; color: #a855f7;">Send</button>
+                </div>
+            </div>
+
         </div>
         <a href="index.html" class="back-button">← Back to Dashboard</a>
     </main>

@@ -8,15 +8,25 @@
 </head>
 <body>
     <main class="container">
-        <header class="header">
-            <h1 style="color: #3b82f6; text-shadow: 0 0 15px rgba(59,130,246,0.8);">Simulation</h1>
+        <header class="header" style="margin-bottom: 1.5rem;">
+            <h1 style="color: #3b82f6; text-shadow: 0 0 15px rgba(59,130,246,0.6);">Simulation</h1>
             <p>Solve high-pressure workplace scenarios.</p>
         </header>
-        <div class="interface-box glow-blue" style="flex-direction: column; padding: 20px;">
-            <button id="gen-scenario-btn" class="login-button">Generate New Scenario</button>
-            <div id="scenario-log" style="width: 100%; text-align: left; margin-top: 20px;"></div>
-            <input type="text" id="scenario-input" placeholder="Your solution..." style="width: 100%; padding: 10px; margin-top: 15px; background: #111; border: 1px solid #333; color: white; display: none;">
+        
+        <div class="interface-box glow-blue" style="flex-direction: column; justify-content: flex-start; overflow-y: auto;">
+            
+            <div style="padding: 15px; border-bottom: 1px solid #222; text-align: center; background: #050505;">
+                <button id="gen-scenario-btn" class="login-button" style="background: #3b82f6; color: white; border: none; font-weight: bold;">🚨 Generate Emergency Scenario</button>
+            </div>
+
+            <div id="scenario-log" style="width: 100%; text-align: left; padding: 20px; flex-grow: 1; overflow-y: auto;"></div>
+            
+            <div style="display: flex; gap: 10px; width: 100%; padding: 20px; border-top: 1px solid #222; background: #050505;">
+                <input type="text" id="scenario-input" placeholder="Enter your solution..." style="flex: 1; padding: 10px; border-radius: 5px; background: #111; border: 1px solid #333; color: white;">
+                <button id="sim-send-btn" class="login-button" style="border-color: #3b82f6; color: #3b82f6;">Send</button>
+            </div>
         </div>
+        
         <a href="index.html" class="back-button">← Back to Dashboard</a>
     </main>
     <script type="module" src="script.js"></script>

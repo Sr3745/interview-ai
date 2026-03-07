@@ -8,14 +8,21 @@
 </head>
 <body>
     <main class="container">
-        <header class="header">
-            <h1 style="color: #ef4444; text-shadow: 0 0 15px rgba(239,68,68,0.8);">Rejection Recovery</h1>
-            <p>Paste your feedback to generate a personalized learning path.</p>
+        <header class="header" style="margin-bottom: 1.5rem;">
+            <h1 style="color: #ef4444; text-shadow: 0 0 15px rgba(239,68,68,0.6);">Rejection Recovery</h1>
+            <p>Paste feedback, get a quiz, and practice.</p>
         </header>
-        <div class="interface-box glow-red" style="flex-direction: column; padding: 20px;">
-            <textarea id="rejection-input" placeholder="Paste rejection letter here..." style="width: 100%; height: 200px; background: #111; border: 1px solid #333; color: white; padding: 10px; border-radius: 8px;"></textarea>
-            <button id="analyze-btn" class="login-button" style="margin-top: 15px;">Analyze & Quiz Me</button>
-            <div id="quiz-area" style="margin-top: 20px; text-align: left; width: 100%; color: #aaa;"></div>
+        <div class="interface-box glow-red" style="flex-direction: column; justify-content: flex-start; overflow-y: auto;">
+            <div id="quiz-log" style="width: 100%; text-align: left; padding: 20px; flex-grow: 1; overflow-y: auto;"></div>
+            
+            <div style="padding: 20px; border-top: 1px solid #222; background: #050505; display: flex; flex-direction: column; gap: 10px;">
+                <textarea id="rejection-input" placeholder="Paste your rejection email here..." style="width: 100%; height: 60px; background: #111; border: 1px solid #333; color: white; padding: 10px; border-radius: 5px; font-family: inherit; resize: none;"></textarea>
+                
+                <div style="display: flex; gap: 10px; width: 100%;">
+                    <input type="text" id="quiz-input" placeholder="Or type your quiz answers here..." style="flex: 1; padding: 10px; border-radius: 5px; background: #111; border: 1px solid #333; color: white;">
+                    <button id="quiz-send-btn" class="login-button" style="border-color: #ef4444; color: #ef4444;">Send</button>
+                </div>
+            </div>
         </div>
         <a href="index.html" class="back-button">← Back to Dashboard</a>
     </main>
